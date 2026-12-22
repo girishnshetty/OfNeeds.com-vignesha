@@ -15,7 +15,7 @@ The connected Google Drive account listed all 145 files across two pages in the 
 | Drive file IDs absent from the archive | 52 |
 | Archive file IDs absent from the current Drive folder | 4 |
 | Checksum-identical pairs confirmed | 6 |
-| Existing grouped catalogue cards with duplicate source links removed | 2 |
+| Verified duplicate PDF sources removed from the website archive | 5 |
 | Restricted Drive files excluded, including a checksum-identical copy | 2 |
 | Previously presented restricted catalogue cards removed | 1 |
 | Empty Drive files flagged | 7 |
@@ -26,7 +26,7 @@ The connected Google Drive account listed all 145 files across two pages in the 
 | Current local catalogue cards | 91 |
 | Current local cards with a previously recorded downloadable source | 84 |
 
-The existing unique archive remains available. The comparison includes a row for each of the 145 Drive files and the 4 historical sources absent from that folder. The approval-pending total is a source-file count and includes copies. Counts in the category breakdown can overlap because one catalogue can cover several categories. Live download permissions, thumbnails, complete document contents, and pricing approval remain unverified through the website service account.
+The website keeps one archive source for each checksum-confirmed catalogue. Old duplicate detail and preview URLs redirect to the retained file. OfNeeds removed redundant Eureka Forbes, Notty Nuts, Puma, TintBox and uppercase sources from the website archive. The comparison includes a row for each of the 145 Drive files and the 4 historical sources absent from that folder. The approval-pending total is a source-file count and includes copies. Counts in the category breakdown can overlap because one catalogue can cover several categories. Live download permissions, thumbnails, complete document contents, and pricing approval remain unverified through the website service account.
 
 The local fallback still uses historical Drive URLs. Seven empty files already show a request-copy action. Previously available historical links, including the four archive-only files, need an authenticated recheck before production. The comparison uses checksum evidence to confirm duplicate bytes. Different Puma editions and other uncertain matches stay available for review.
 

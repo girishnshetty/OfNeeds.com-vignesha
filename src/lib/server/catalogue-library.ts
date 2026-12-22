@@ -16,8 +16,8 @@ function archivePreview(id: string, file: { available: boolean; preview: string;
 }
 
 const legacy = catalogueCollections.map(collection => {
- const retained = collection.sources.filter(source => !Object.hasOwn(review.confirmedArchiveDuplicates, source.id));
- const file = retained[0] ?? collection;
+ const file = collection;
+ const sources = collection.sources;
  const title = file.displayName;
  const categories = catalogueCategoriesFor(file.category, title);
  const category = categories[0];
@@ -26,17 +26,17 @@ const legacy = catalogueCollections.map(collection => {
   title, category, categories, categoryAliases: [file.category], brand: catalogueBrand(title),
   year: catalogueYear(title), edition: null,
   description: `Browse ${title} for ${category.toLowerCase()} ideas and request availability, customization and bulk pricing from OfNeeds.`,
-  keywords: retained.map(source => source.sourceName).join(' '),
+  keywords: sources.map(source => source.sourceName).join(' '),
   format: file.format === 'PPTX' ? 'PPTX' : 'PDF',
   size: file.size || null, created: null, modified: null,
   cover: file.hasCover ? file.image : null,
   ...archivePreview(archiveId(collection.id), file), download: file.available ? file.download : null,
   featured: false, indexable: false, order: file.hasCover && file.available ? 100 : file.available ? 200 : 300,
-  ...(retained.length > 1 ? { copies: retained.filter(source => source.available).map(source => ({
+  ...(sources.length > 1 ? { copies: sources.filter(source => source.available).map(source => ({
    title: source.sourceName, preview: source.preview, download: source.download, size: source.size
   })) } : {})
  };
- return { catalogue, fileIds: collection.sources.map(source => source.id), copies: retained };
+ return { catalogue, fileIds: sources.map(source => source.id), copies: sources };
 });
 
 const folderId = env.GOOGLE_DRIVE_FOLDER_ID?.trim() || '';
@@ -67,6 +67,16 @@ function mergeLibrary(entries: DriveEntry[], report: CatalogueScanReport | null)
  const items = entries.filter(entry => !entry.redirectsTo).map(entry => entry.catalogue);
  const redirects = new Map<string, string>();
  const byFile = new Map(entries.map(entry => [entry.fileId, entry]));
+ const verifiedHashes = new Map(Object.entries(review.confirmedArchiveDuplicateSha256));
+ for (const [duplicate, retained] of Object.entries(review.confirmedArchiveDuplicates)) {
+  redirects.set(archiveId(duplicate), archiveId(retained));
+  const publishedCopy = byFile.get(duplicate);
+  const checksum = verifiedHashes.get(duplicate);
+  // A file replaced in Drive with different bytes is a separate catalogue.
+  if (!byFile.has(retained) && checksum && publishedCopy?.hashes.includes(checksum)) {
+   byFile.set(retained, publishedCopy);
+  }
+ }
  const blocked = new Set(report?.decisions.filter(item => ['Restricted', 'Inaccessible', 'Empty file', 'Awaiting approval'].includes(item.status)).map(item => item.id));
  for (const entry of entries) {
   if (entry.redirectsTo) redirects.set(entry.catalogue.id, entry.redirectsTo);

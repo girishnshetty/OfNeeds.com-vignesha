@@ -1,5 +1,6 @@
 import { catalogueMedia, readCatalogueLibrary } from '$lib/server/catalogue-library';
 import { publicCataloguePdf } from '$lib/server/public-catalogue-pdf';
+import { cataloguePath } from '$lib/catalogue-library';
 import { DriveError, pdfMime, presentationMime } from '$lib/server/drive-client';
 import type { RequestHandler } from './$types';
 
@@ -12,7 +13,11 @@ export const GET: RequestHandler = async ({ params, request }) => {
  if (range && !singleRange.test(range)) return new Response('Range not supported', { status: 416, headers: noStore });
  if (/^archive-[a-f0-9]{28}$/.test(params.id)) {
   if (params.kind !== 'preview') return new Response('Catalogue media unavailable', { status: 404, headers: noStore });
-  const { items } = await readCatalogueLibrary();
+  const { items, redirects } = await readCatalogueLibrary();
+  const destination = redirects.get(params.id);
+  if (destination) return new Response(null, {
+   status: 301, headers: { ...noStore, Location: cataloguePath(destination) + '/media/preview' }
+  });
   const catalogue = items.find(item => item.id === params.id);
   if (catalogue?.format !== 'PDF' || !catalogue.sourcePreview || !catalogue.download) {
    return new Response('Catalogue PDF unavailable', { status: 404, headers: noStore });

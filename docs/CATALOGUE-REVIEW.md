@@ -2,7 +2,7 @@
 
 Local audit: 19 October 2026. Last recorded remote metadata check: 5 October 2026. Current Drive access and complete file contents have not been verified. Do not delete supplier originals or select a latest edition from filenames alone.
 
-Counts: {"sourceFiles":97,"historicallyDownloadable":90,"historicalZeroByte":7,"localCovers":84}
+Counts: {"sourceFiles":91,"historicallyDownloadable":84,"historicalZeroByte":7,"localCovers":78}
 
 ## Request replacement copies
 
@@ -14,13 +14,13 @@ Counts: {"sourceFiles":97,"historicallyDownloadable":90,"historicalZeroByte":7,"
 - Toburo Bags.pdf — 1yxmqyhPBs-kp9fEhcUR8h5MdIgIFHFGu
 - Toburo Felt Bags and Bottles Catalog.pdf — 1dxBiZzi6dSagfhD70u13XpAZZ_txV6Wu
 
-## Possible duplicate editions
+## Confirmed website duplicates archived
 
-- Eureka Forbes Catalogue 2026 MRP (1).pdf / Eureka Forbes Catalogue 2026 MRP.pdf: matching cover bytes and displayed size, full contents unverified.
-- Notty Nuts - September - MRP (1).pdf / Notty Nuts - September - MRP.pdf: matching cover bytes and displayed size, full contents unverified.
-- Puma Catalog.pdf / Puma Catalog1.pdf: matching cover bytes and displayed size, full contents unverified.
-- TintBox Catalogue 2026 - TCH (1).pdf / TintBox Catalogue 2026 - TCH.pdf: matching cover bytes and displayed size, full contents unverified.
-- uppercase catalogue-2025_Digital Final (1).pdf / uppercase catalogue-2025_Digital Final.pdf: matching cover bytes and displayed size, full contents unverified.
+- Eureka Forbes Catalogue 2026 MRP (1).pdf
+- Notty Nuts - September - MRP (1).pdf
+- Puma Catalog1.pdf
+- TintBox Catalogue 2026 - TCH (1).pdf
+- uppercase catalogue-2025_Digital Final (1).pdf
 
 ## Large files
 

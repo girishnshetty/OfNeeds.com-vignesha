@@ -37,12 +37,12 @@ test('budget filters never classify unpriced product types or invent package pri
 	assert.equal(productSelections.filter((p) => p.price !== null).length, 2);
 });
 test('catalogue grouping retains eligible archive IDs and hides historical empty download actions', () => {
-	assert.equal(catalogues.length, 96);
+	assert.equal(catalogues.length, 91);
 	assert.equal(catalogueCollections.length, 91);
 	assert.equal(catalogueCollections.filter((file) => file.available).length, 84);
 	assert.ok(!catalogues.some(file => /^current stoc/i.test(file.name)));
-	assert.equal(catalogueCollections.filter((file) => file.possibleDuplicate).length, 5);
-	assert.equal(new Set(catalogueCollections.flatMap((file) => file.sources.map((source) => source.id))).size, 96);
+	assert.equal(catalogueCollections.filter((file) => file.possibleDuplicate).length, 0);
+	assert.equal(new Set(catalogueCollections.flatMap((file) => file.sources.map((source) => source.id))).size, 91);
 	assert.equal(catalogues.filter((file) => file.status === 'request-copy').length, 7);
 });
 test('archived Drive catalogues have in-page preview URLs that retain their sharing key', () => {

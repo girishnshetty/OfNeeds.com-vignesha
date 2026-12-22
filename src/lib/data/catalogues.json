@@ -285,21 +285,6 @@
     "available": true
   },
   {
-    "id": "16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I",
-    "name": "Eureka Forbes Catalogue 2026 MRP (1).pdf",
-    "size": "18.1 MB",
-    "category": "Home & Appliances",
-    "format": "PDF",
-    "preview": "https://drive.google.com/file/d/16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I/view",
-    "download": "https://drive.google.com/uc?export=download&id=16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I",
-    "available": true,
-    "image": "/catalogue-images/16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I-cover.webp",
-    "alt": "Eureka Forbes Catalogue 2026 MRP (1).pdf catalogue cover",
-    "width": 800,
-    "height": 1131,
-    "hasCover": true
-  },
-  {
     "id": "1fjtH615VQ3Hma7fsOmjsRt1EUGTGmymo",
     "name": "Eureka Forbes Catalogue 2026 MRP.pdf",
     "size": "18.1 MB",
@@ -675,21 +660,6 @@
     "hasCover": true
   },
   {
-    "id": "1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr",
-    "name": "Notty Nuts - September - MRP (1).pdf",
-    "size": "1.9 MB",
-    "category": "Food & Hampers",
-    "format": "PDF",
-    "preview": "https://drive.google.com/file/d/1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr/view",
-    "download": "https://drive.google.com/uc?export=download&id=1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr",
-    "available": true,
-    "image": "/catalogue-images/1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr-cover.webp",
-    "alt": "Notty Nuts - September - MRP (1).pdf catalogue cover",
-    "width": 800,
-    "height": 450,
-    "hasCover": true
-  },
-  {
     "id": "1Pil09obj9tOcY9862cHS3JeSQr0fwuQi",
     "name": "Notty Nuts - September - MRP.pdf",
     "size": "1.9 MB",
@@ -760,21 +730,6 @@
     "available": true,
     "image": "/catalogue-images/1d2PaD9vdt-DRMnOWwR1j7Oih_DTdqZcE-cover.webp",
     "alt": "Puma Catalog.pdf catalogue cover",
-    "width": 800,
-    "height": 600,
-    "hasCover": true
-  },
-  {
-    "id": "19ZrpzLeceNi_S4k0R6Rttuw7MomDxcCA",
-    "name": "Puma Catalog1.pdf",
-    "size": "11.3 MB",
-    "category": "Apparel",
-    "format": "PDF",
-    "preview": "https://drive.google.com/file/d/19ZrpzLeceNi_S4k0R6Rttuw7MomDxcCA/view",
-    "download": "https://drive.google.com/uc?export=download&id=19ZrpzLeceNi_S4k0R6Rttuw7MomDxcCA",
-    "available": true,
-    "image": "/catalogue-images/19ZrpzLeceNi_S4k0R6Rttuw7MomDxcCA-cover.webp",
-    "alt": "Puma Catalog1.pdf catalogue cover",
     "width": 800,
     "height": 600,
     "hasCover": true
@@ -1003,21 +958,6 @@
     "width": 0,
     "height": 0,
     "hasCover": false
-  },
-  {
-    "id": "1hR-NJ36tiFQvyrPc_xVCRn-q-ZIPSspj",
-    "name": "TintBox Catalogue 2026 - TCH (1).pdf",
-    "size": "2.5 MB",
-    "category": "Drinkware",
-    "format": "PDF",
-    "preview": "https://drive.google.com/file/d/1hR-NJ36tiFQvyrPc_xVCRn-q-ZIPSspj/view",
-    "download": "https://drive.google.com/uc?export=download&id=1hR-NJ36tiFQvyrPc_xVCRn-q-ZIPSspj",
-    "available": true,
-    "image": "/catalogue-images/1hR-NJ36tiFQvyrPc_xVCRn-q-ZIPSspj-cover.webp",
-    "alt": "TintBox Catalogue 2026 - TCH (1).pdf catalogue cover",
-    "width": 800,
-    "height": 1131,
-    "hasCover": true
   },
   {
     "id": "1xoNfS7klP05H6y6Plvu8TlHLz0OxDSj7",
@@ -1362,21 +1302,6 @@
     "alt": "Unwrap happiness.pdf catalogue cover",
     "width": 800,
     "height": 566,
-    "hasCover": true
-  },
-  {
-    "id": "1avGWCj3rGQcP6tduaOZ6BuHhGI3lQ6EV",
-    "name": "uppercase catalogue-2025_Digital Final (1).pdf",
-    "size": "5.8 MB",
-    "category": "Bags",
-    "format": "PDF",
-    "preview": "https://drive.google.com/file/d/1avGWCj3rGQcP6tduaOZ6BuHhGI3lQ6EV/view",
-    "download": "https://drive.google.com/uc?export=download&id=1avGWCj3rGQcP6tduaOZ6BuHhGI3lQ6EV",
-    "available": true,
-    "image": "/catalogue-images/1avGWCj3rGQcP6tduaOZ6BuHhGI3lQ6EV-cover.webp",
-    "alt": "uppercase catalogue-2025_Digital Final (1).pdf catalogue cover",
-    "width": 800,
-    "height": 1131,
     "hasCover": true
   },
   {

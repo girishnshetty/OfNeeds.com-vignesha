@@ -20,9 +20,10 @@ export const catalogues = files.map((file) => ({ ...file, sourceName: file.name,
 export const catalogueFolderUrl = 'https://drive.google.com/drive/folders/1mO-eeV-4dVE-8AUtDQOuJI80twGfsw7r';
 export const catalogueCategories = ['All', 'Apparel', 'Drinkware', 'Bags', 'Tech & Gadgets', 'Notebooks', 'Pens', 'Accessories', 'Home & Appliances', 'Footwear', 'Food & Hampers', 'Gift Sets', 'Eco Gift Sets', 'General Gifting'];
 const seen = new Set<string>();
+const possibleDuplicates: readonly { ids: readonly string[] }[] = review.possibleDuplicates;
 export const catalogueCollections = catalogues.flatMap((file) => {
  if (seen.has(file.id)) return [];
- const group = review.possibleDuplicates.find((group) => group.ids.includes(file.id));
+ const group = possibleDuplicates.find((group) => group.ids.includes(file.id));
  const sources = group ? catalogues.filter((item) => group.ids.includes(item.id)) : [file];
  sources.forEach((source) => seen.add(source.id));
  return [{ ...file, sources, displayName: group ? file.displayName.replace(/\s*\(1\)/, '').replace(/Catalog1/i, 'Catalog') : file.displayName, possibleDuplicate: !!group }];

@@ -78,6 +78,20 @@ if (serve) {
   assert.match(range.headers.get('content-range'), /^bytes 0-7\//);
   assert.equal(await range.text(), '%PDF-1.4');
   const archiveId = fileId => 'archive-' + createHash('sha256').update(fileId).digest('hex').slice(0, 28);
+  const { default: archiveReview } = await import('../src/lib/server/catalogue-review.json', { with: { type: 'json' } });
+  for (const [duplicate, kept] of Object.entries(archiveReview.confirmedArchiveDuplicates)) {
+   const oldRoute = '/catalogues/' + archiveId(duplicate);
+   const currentRoute = '/catalogues/' + archiveId(kept);
+   const oldPage = await get(oldRoute);
+   assert.equal(oldPage.status, 301);
+   assert.equal(oldPage.headers.get('location'), currentRoute);
+   const oldPdf = await get(oldRoute + '/media/preview');
+   assert.equal(oldPdf.status, 301);
+   assert.equal(oldPdf.headers.get('location'), currentRoute + '/media/preview');
+   const current = await get(currentRoute);
+   assert.equal(current.status, 200);
+   assert.doesNotMatch(await current.text(), new RegExp(duplicate));
+  }
   const publicArchive = '/catalogues/' + archiveId('12gaCJDUtipdnI8JX-D3Prd5JvGz9oqn2');
   const publicDetail = await (await get(publicArchive)).text();
   assert.ok(publicDetail.includes(archiveId('12gaCJDUtipdnI8JX-D3Prd5JvGz9oqn2') + '/media/preview'));

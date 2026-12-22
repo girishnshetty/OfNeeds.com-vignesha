@@ -3,10 +3,10 @@
   "remoteMetadataLastCheckedAt": "2026-10-05",
   "limitation": "Current Google Drive permissions and complete PDF contents were not verified. Matching covers and displayed sizes establish possible duplicates only. Original source records are retained.",
   "counts": {
-    "sourceFiles": 97,
-    "historicallyDownloadable": 90,
+    "sourceFiles": 91,
+    "historicallyDownloadable": 84,
     "historicalZeroByte": 7,
-    "localCovers": 84
+    "localCovers": 78
   },
   "unavailable": [
     {
@@ -52,68 +52,7 @@
       "action": "Hide download; request a replacement copy"
     }
   ],
-  "possibleDuplicates": [
-    {
-      "ids": [
-        "16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I",
-        "1fjtH615VQ3Hma7fsOmjsRt1EUGTGmymo"
-      ],
-      "names": [
-        "Eureka Forbes Catalogue 2026 MRP (1).pdf",
-        "Eureka Forbes Catalogue 2026 MRP.pdf"
-      ],
-      "evidence": "Byte-identical local cover and equal displayed download size",
-      "action": "Group sources without choosing a latest edition; owner must compare complete files"
-    },
-    {
-      "ids": [
-        "1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr",
-        "1Pil09obj9tOcY9862cHS3JeSQr0fwuQi"
-      ],
-      "names": [
-        "Notty Nuts - September - MRP (1).pdf",
-        "Notty Nuts - September - MRP.pdf"
-      ],
-      "evidence": "Byte-identical local cover and equal displayed download size",
-      "action": "Group sources without choosing a latest edition; owner must compare complete files"
-    },
-    {
-      "ids": [
-        "1d2PaD9vdt-DRMnOWwR1j7Oih_DTdqZcE",
-        "19ZrpzLeceNi_S4k0R6Rttuw7MomDxcCA"
-      ],
-      "names": [
-        "Puma Catalog.pdf",
-        "Puma Catalog1.pdf"
-      ],
-      "evidence": "Byte-identical local cover and equal displayed download size",
-      "action": "Group sources without choosing a latest edition; owner must compare complete files"
-    },
-    {
-      "ids": [
-        "1hR-NJ36tiFQvyrPc_xVCRn-q-ZIPSspj",
-        "1xoNfS7klP05H6y6Plvu8TlHLz0OxDSj7"
-      ],
-      "names": [
-        "TintBox Catalogue 2026 - TCH (1).pdf",
-        "TintBox Catalogue 2026 - TCH.pdf"
-      ],
-      "evidence": "Byte-identical local cover and equal displayed download size",
-      "action": "Group sources without choosing a latest edition; owner must compare complete files"
-    },
-    {
-      "ids": [
-        "1avGWCj3rGQcP6tduaOZ6BuHhGI3lQ6EV",
-        "1KEO49NE4rgvd_M58jro3zdQKv-lMLXF9"
-      ],
-      "names": [
-        "uppercase catalogue-2025_Digital Final (1).pdf",
-        "uppercase catalogue-2025_Digital Final.pdf"
-      ],
-      "evidence": "Byte-identical local cover and equal displayed download size",
-      "action": "Group sources without choosing a latest edition; owner must compare complete files"
-    }
-  ],
+  "possibleDuplicates": [],
   "oversized": [
     {
       "id": "1xrOYv2a7VAZtL-b0_XIoR0UbJfghjzwA",
