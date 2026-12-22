@@ -1,0 +1,14 @@
+{
+  "excludedIdFingerprints": [
+    "570e7a2f181f9b55c83e539ff2055da981a2da06b5060523916e3eb87b965240",
+    "246b88e9550095a3f7432c8c0b84af85dc6fc9aa36efb8d9bc396d9b39637fc8"
+  ],
+  "excludedChecksumFingerprints": [
+    "de2282b5a854da1d115ee529e3522fe62894c8f4f6ecc095a60121f5a51371e2",
+    "6179e82ef69203768c17f5f9cea3c0114f7a351405c8ae16d6d4970fa76028fb"
+  ],
+  "confirmedArchiveDuplicates": {
+    "16nkpYs4_0IJaZpnmk6mclyKvnZdnQW3I": "1fjtH615VQ3Hma7fsOmjsRt1EUGTGmymo",
+    "1veIcH8rqj5Jp48EBvQJpLbyzZx4DOujr": "1Pil09obj9tOcY9862cHS3JeSQr0fwuQi"
+  }
+}

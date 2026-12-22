@@ -1,0 +1,18 @@
+{
+  "executive": {
+    "src": "/media/hero-executive-cutout-1200.a7dfe8db9811.webp",
+    "srcset": "/media/hero-executive-cutout-480.8c8b0113a2f6.webp 480w, /media/hero-executive-cutout-640.b42e10f4ba95.webp 640w, /media/hero-executive-cutout-800.6bc52d93c7aa.webp 800w, /media/hero-executive-cutout-1200.a7dfe8db9811.webp 1200w",
+    "avifSrcset": "/media/hero-executive-cutout-480.c02d815ce3ed.avif 480w, /media/hero-executive-cutout-640.1a9b6a8c5368.avif 640w, /media/hero-executive-cutout-800.c48c1d4447ed.avif 800w, /media/hero-executive-cutout-1200.32b49769702c.avif 1200w",
+    "width": 1200,
+    "height": 841,
+    "alt": "Illustrative executive gift set with black gift boxes, gold ribbon, notebook, bottle, globe and leather case on a transparent background"
+  },
+  "welcome": {
+    "src": "/media/hero-welcome-cutout-1200.5d9e870addcc.webp",
+    "srcset": "/media/hero-welcome-cutout-480.5ed6c8e9224c.webp 480w, /media/hero-welcome-cutout-640.b85cbc0ad66a.webp 640w, /media/hero-welcome-cutout-800.b4c08869446e.webp 800w, /media/hero-welcome-cutout-1200.5d9e870addcc.webp 1200w",
+    "avifSrcset": "/media/hero-welcome-cutout-480.cb082a57210e.avif 480w, /media/hero-welcome-cutout-640.36140814fdd6.avif 640w, /media/hero-welcome-cutout-800.0dce6cccfcf7.avif 800w, /media/hero-welcome-cutout-1200.ad9cc5027ef3.avif 1200w",
+    "width": 1200,
+    "height": 955,
+    "alt": "Illustrative welcome kit with white polo, bottle, mug, notebook and pen on pastel-blue display stands, with transparent surroundings"
+  }
+}

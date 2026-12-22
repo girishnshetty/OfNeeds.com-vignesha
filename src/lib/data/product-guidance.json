@@ -1,0 +1,82 @@
+{
+  "t-shirts": [
+    {
+      "title": "Specify the polo, not just a size label",
+      "text": "Share the preferred fabric, fit, colour and a size-by-quantity breakdown. The selected model’s size chart, fabric specification and care instructions need confirmation before approval."
+    },
+    {
+      "title": "Review left-chest branding",
+      "text": "The image shows an OfNeeds chest-logo mockup. Provide your own vector artwork and preferred placement. Printing or embroidery compatibility, logo dimensions and the final proof are confirmed for the actual garment."
+    }
+  ],
+  "notebooks": [
+    {
+      "title": "Choose the writing format",
+      "text": "Confirm the cover material, page size, ruling, sheet count and binding for your chosen notebook or diary. A dated diary and an undated notebook serve different planning needs."
+    },
+    {
+      "title": "Plan the cover and packing",
+      "text": "Discuss logo position, any approved personalization and a pen pairing. Ask which branding methods suit the selected cover and whether each item needs individual presentation packaging."
+    }
+  ],
+  "caps": [
+    {
+      "title": "Confirm the cap construction",
+      "text": "Share the intended use, preferred colour and fit requirements. Confirm the selected model’s fabric, closure, crown construction and available sizing rather than inferring them from the photograph."
+    },
+    {
+      "title": "Check the artwork on the crown",
+      "text": "Review logo size, seam positions and the branding area. Small lettering and detailed artwork may need an approved adjustment; the chosen printing or embroidery method is confirmed against the actual cap."
+    }
+  ],
+  "trophies": [
+    {
+      "title": "Prepare the recognition list",
+      "text": "Collect award titles, recipient names, designations and event dates in one approved list. Confirm the selected award’s material, dimensions, base and presentation packaging."
+    },
+    {
+      "title": "Proof every personalized detail",
+      "text": "The pictured awards are branding references. Review the final logo, text alignment and spelling before personalization. Share the presentation date so production and protective delivery arrangements can be confirmed."
+    }
+  ],
+  "steel-sipper-bottle": [
+    {
+      "title": "Match the bottle to its use",
+      "text": "Specify the capacity, preferred material, lid style and finish. Insulation, leak resistance and care requirements must be verified for the chosen model; they are not inferred from the product image."
+    },
+    {
+      "title": "Review the branding surface",
+      "text": "Share logo artwork, preferred position and whether bottles are standalone gifts or part of a kit. Printing or engraving options and suitable packaging are confirmed for the selected finish."
+    }
+  ],
+  "jackets": [
+    {
+      "title": "Choose a layer for the setting",
+      "text": "Describe whether jackets are for office commutes, offsites or outdoor teams. Confirm the selected fabric, lining, fastening, fit and size chart. The image illustrates a style direction without promising a specific weather rating."
+    },
+    {
+      "title": "Coordinate logo placement and sizing",
+      "text": "Discuss left-chest, sleeve or back branding with the garment specification. Ask which method is compatible with the shell and lining, then approve the artwork and a complete size split together."
+    }
+  ],
+  "reusable-tote-bag": [
+    {
+      "title": "Check capacity and construction",
+      "text": "Share what the bag needs to carry and confirm its dimensions, fabric, handle length and any gusset. Reusability describes its intended repeated use; material certifications require separate verification."
+    },
+    {
+      "title": "Plan a readable logo print",
+      "text": "Review the print area, colour contrast and artwork against the chosen fabric. Include any packing inserts or accompanying products in the enquiry so the tote can be quoted as part of the complete gift."
+    }
+  ],
+  "backpacks": [
+    {
+      "title": "Start with the devices and daily load",
+      "text": "Provide laptop dimensions and describe the recipient’s commute. Confirm the selected model’s compartments, padding, capacity, closures and material. The photograph does not establish a particular device fit or water-resistance rating."
+    },
+    {
+      "title": "Include branding and distribution",
+      "text": "Discuss logo position and method on the actual bag construction. If the bag will contain a welcome kit, list the contents and packing sequence, then confirm quantities, destinations and the delivery plan."
+    }
+  ]
+}

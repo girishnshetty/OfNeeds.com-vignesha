@@ -1,0 +1,52 @@
+{
+  "welcome-kit-starter": {
+    "src": "/media/collection-welcome-kit-starter-960.6e7676622733.webp",
+    "srcset": "/media/collection-welcome-kit-starter-320.7587a86731e7.webp 320w, /media/collection-welcome-kit-starter-640.4682b2a731f0.webp 640w, /media/collection-welcome-kit-starter-960.6e7676622733.webp 960w",
+    "avifSrcset": "/media/collection-welcome-kit-starter-320.627452db6637.avif 320w, /media/collection-welcome-kit-starter-640.36b89dcf3a3c.avif 640w, /media/collection-welcome-kit-starter-960.850b8740849c.avif 960w",
+    "width": 960,
+    "height": 960,
+    "alt": "Illustrative OfNeeds starter kit with a round-neck T-shirt, notebook, pen and welcome card",
+    "position": "50% 50%",
+    "fit": "contain"
+  },
+  "welcome-kit-executive": {
+    "src": "/media/collection-welcome-kit-executive-960.62295ec76014.webp",
+    "srcset": "/media/collection-welcome-kit-executive-320.1203198b74df.webp 320w, /media/collection-welcome-kit-executive-640.6ea8ca72b052.webp 640w, /media/collection-welcome-kit-executive-960.62295ec76014.webp 960w",
+    "avifSrcset": "/media/collection-welcome-kit-executive-320.94ef5181f911.avif 320w, /media/collection-welcome-kit-executive-640.5326020547c0.avif 640w, /media/collection-welcome-kit-executive-960.4db87d8cce2f.avif 960w",
+    "width": 960,
+    "height": 960,
+    "alt": "Illustrative OfNeeds executive kit with a collared polo, executive notebook, pen and sipper bottle",
+    "position": "50% 50%",
+    "fit": "contain"
+  },
+  "formal-shirts": {
+    "src": "/media/collection-formal-shirts-960.64fe909361ff.webp",
+    "srcset": "/media/collection-formal-shirts-320.9afdd719f231.webp 320w, /media/collection-formal-shirts-640.e22e90962b78.webp 640w, /media/collection-formal-shirts-960.64fe909361ff.webp 960w",
+    "avifSrcset": "/media/collection-formal-shirts-320.1cdcbafebab6.avif 320w, /media/collection-formal-shirts-640.a81dcc56f947.avif 640w, /media/collection-formal-shirts-960.a14e9d759423.avif 960w",
+    "width": 960,
+    "height": 960,
+    "alt": "Illustrative formal shirt styling with OfNeeds branding on the wearer’s left chest",
+    "position": "50% 50%",
+    "fit": "contain"
+  },
+  "corporate-hoodies": {
+    "src": "/media/collection-corporate-hoodies-960.70932be96a26.webp",
+    "srcset": "/media/collection-corporate-hoodies-320.1576b7d413dc.webp 320w, /media/collection-corporate-hoodies-640.9cf8877a95c2.webp 640w, /media/collection-corporate-hoodies-960.70932be96a26.webp 960w",
+    "avifSrcset": "/media/collection-corporate-hoodies-320.420545b4a0b8.avif 320w, /media/collection-corporate-hoodies-640.58783dcbf58f.avif 640w, /media/collection-corporate-hoodies-960.43479e13a9d0.avif 960w",
+    "width": 960,
+    "height": 960,
+    "alt": "Illustrative grey pullover hoodie with OfNeeds branding on the wearer’s left chest",
+    "position": "50% 50%",
+    "fit": "contain"
+  },
+  "corporate-uniforms": {
+    "src": "/media/collection-corporate-uniforms-960.81ae0f22a77e.webp",
+    "srcset": "/media/collection-corporate-uniforms-320.ed5228954de9.webp 320w, /media/collection-corporate-uniforms-640.5f4ee22e9057.webp 640w, /media/collection-corporate-uniforms-960.81ae0f22a77e.webp 960w",
+    "avifSrcset": "/media/collection-corporate-uniforms-320.fa48f2f33111.avif 320w, /media/collection-corporate-uniforms-640.50d513aa95f5.avif 640w, /media/collection-corporate-uniforms-960.86eb24f24011.avif 960w",
+    "width": 960,
+    "height": 960,
+    "alt": "Illustrative coordinated corporate uniforms with OfNeeds left-chest branding",
+    "position": "50% 50%",
+    "fit": "contain"
+  }
+}

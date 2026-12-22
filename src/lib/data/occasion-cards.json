@@ -1,0 +1,114 @@
+[
+  {
+    "id": "onboarding",
+    "label": "Employee Onboarding",
+    "description": "Make the first day feel personal.",
+    "href": "/employee-welcome-kits-bangalore",
+    "photo": {
+      "src": "/media/occasion-onboarding-960.081d550ac4da.webp",
+      "srcset": "/media/occasion-onboarding-360.e83ff121efdb.webp 360w, /media/occasion-onboarding-640.1fd89240c469.webp 640w, /media/occasion-onboarding-960.081d550ac4da.webp 960w",
+      "avifSrcset": "/media/occasion-onboarding-360.802a28ccf4d3.avif 360w, /media/occasion-onboarding-640.87b189df9305.avif 640w, /media/occasion-onboarding-960.334f18f485bf.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: black branded t-shirt, navy notebook, pen and welcome card"
+    }
+  },
+  {
+    "id": "recognition",
+    "label": "Employee Recognition",
+    "description": "Recognize the people behind it all.",
+    "href": "/employee-recognition-gifts",
+    "photo": {
+      "src": "/media/occasion-recognition-960.649849db6638.webp",
+      "srcset": "/media/occasion-recognition-360.b53fff665fa4.webp 360w, /media/occasion-recognition-640.953ea681d18d.webp 640w, /media/occasion-recognition-960.649849db6638.webp 960w",
+      "avifSrcset": "/media/occasion-recognition-360.ae5392115eda.avif 360w, /media/occasion-recognition-640.ac04d88fa315.avif 640w, /media/occasion-recognition-960.7fb181ee1d10.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: matching navy and ivory gift box, notebook and mug"
+    }
+  },
+  {
+    "id": "clients",
+    "label": "Client Appreciation",
+    "description": "A gesture that means business.",
+    "href": "/corporate-gifts-for-clients",
+    "photo": {
+      "src": "/media/occasion-clients-960.2b7369d55b6d.webp",
+      "srcset": "/media/occasion-clients-360.cc6450f50dc3.webp 360w, /media/occasion-clients-640.38cf3a73858f.webp 640w, /media/occasion-clients-960.2b7369d55b6d.webp 960w",
+      "avifSrcset": "/media/occasion-clients-360.4a046baaf87e.avif 360w, /media/occasion-clients-640.78d35b99d2b6.avif 640w, /media/occasion-clients-960.37c6accc9985.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: black and gold executive gift hamper with notebook, flask and desk accessories"
+    }
+  },
+  {
+    "id": "diwali",
+    "label": "Diwali Gifting",
+    "description": "A thoughtful festive thank you.",
+    "href": "/diwali-corporate-gifts",
+    "photo": {
+      "src": "/media/occasion-diwali-960.db120867d0d9.webp",
+      "srcset": "/media/occasion-diwali-360.7a766fa47cda.webp 360w, /media/occasion-diwali-640.4e18955bcc16.webp 640w, /media/occasion-diwali-960.db120867d0d9.webp 960w",
+      "avifSrcset": "/media/occasion-diwali-360.2b9bf9b042c9.avif 360w, /media/occasion-diwali-640.67ac69e7ab24.avif 640w, /media/occasion-diwali-960.b3894bab982c.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: navy festive gift box with sweets, nuts, gold ribbon and brass diya"
+    }
+  },
+  {
+    "id": "new-year",
+    "label": "New Year Gifting",
+    "description": "Start the next chapter together.",
+    "href": "/new-year-corporate-gifts",
+    "photo": {
+      "src": "/media/occasion-new-year-960.d23cf1960df8.webp",
+      "srcset": "/media/occasion-new-year-360.eca029639fc7.webp 360w, /media/occasion-new-year-640.501263056d9e.webp 640w, /media/occasion-new-year-960.d23cf1960df8.webp 960w",
+      "avifSrcset": "/media/occasion-new-year-360.c8127240f7c5.avif 360w, /media/occasion-new-year-640.94f96b524b6b.avif 640w, /media/occasion-new-year-960.ba4431ec7604.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: new year desk gift ideas with diary, steel bottle, headphones, charging stand and pen"
+    }
+  },
+  {
+    "id": "events",
+    "label": "Corporate Events",
+    "description": "Bring your team and brand together.",
+    "href": "/event-merchandise",
+    "photo": {
+      "src": "/media/occasion-events-960.fcfa01caf054.webp",
+      "srcset": "/media/occasion-events-360.1865971f1c24.webp 360w, /media/occasion-events-640.4b82e7d53a13.webp 640w, /media/occasion-events-960.fcfa01caf054.webp 960w",
+      "avifSrcset": "/media/occasion-events-360.582774a90c17.avif 360w, /media/occasion-events-640.609f8abc0416.avif 640w, /media/occasion-events-960.f2c9b690c8ce.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: blush and sage event gift kit with notebook, tumbler and accessories"
+    }
+  },
+  {
+    "id": "conferences",
+    "label": "Conferences",
+    "description": "Leave a useful, lasting impression.",
+    "href": "/event-merchandise",
+    "photo": {
+      "src": "/media/occasion-conferences-960.afc1d79bbe78.webp",
+      "srcset": "/media/occasion-conferences-360.5d970623ce36.webp 360w, /media/occasion-conferences-640.2b883bbb28ad.webp 640w, /media/occasion-conferences-960.afc1d79bbe78.webp 960w",
+      "avifSrcset": "/media/occasion-conferences-360.1fdd26b9ad08.avif 360w, /media/occasion-conferences-640.5d6665384be9.avif 640w, /media/occasion-conferences-960.7afa6902ebca.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: conference delegate kit with folded white polo, bottle, mug, notebook and pen"
+    }
+  },
+  {
+    "id": "promotions",
+    "label": "Promotional Campaigns",
+    "description": "Put your identity into everyday life.",
+    "href": "/branded-merchandise",
+    "photo": {
+      "src": "/media/occasion-promotions-960.9df55d6696c7.webp",
+      "srcset": "/media/occasion-promotions-360.da9635d6672d.webp 360w, /media/occasion-promotions-640.929d66dcb57a.webp 640w, /media/occasion-promotions-960.9df55d6696c7.webp 960w",
+      "avifSrcset": "/media/occasion-promotions-360.d59a67b16ee7.avif 360w, /media/occasion-promotions-640.3e97c40e444d.avif 640w, /media/occasion-promotions-960.0ac531243f11.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds gifting mockup: reusable canvas tote, kraft notebook, navy tumbler, pen and cork coaster"
+    }
+  }
+]

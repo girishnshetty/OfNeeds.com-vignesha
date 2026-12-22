@@ -1,0 +1,16 @@
+{
+  "testedAt": "2026-12-22T11:38:53.788Z",
+  "base": "http://127.0.0.1:5176",
+  "pages": 381,
+  "homepageReachablePages": 381,
+  "uniqueTitles": 381,
+  "uniqueDescriptions": 381,
+  "internalLinks": 1108,
+  "imageSources": 406,
+  "imageElements": 2611,
+  "structuredDataNodes": 2575,
+  "permanentAliases": 27,
+  "previewNoindex": true,
+  "productionCanonicalOrigin": "https://www.ofneeds.com",
+  "failures": []
+}

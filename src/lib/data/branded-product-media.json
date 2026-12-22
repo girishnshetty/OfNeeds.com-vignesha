@@ -1,0 +1,82 @@
+{
+  "t-shirts": {
+    "src": "/media/branded-product-t-shirts-960.04c84875bf37.webp",
+    "srcset": "/media/branded-product-t-shirts-320.1fd9ea5d0016.webp 320w, /media/branded-product-t-shirts-640.dedd634e4c86.webp 640w, /media/branded-product-t-shirts-960.04c84875bf37.webp 960w",
+    "avifSrcset": "/media/branded-product-t-shirts-320.fc24e06d0534.avif 320w, /media/branded-product-t-shirts-640.74aef88c59d3.avif 640w, /media/branded-product-t-shirts-960.228ac2048a5a.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: navy polo T-shirt with left-chest embroidery",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "notebooks": {
+    "src": "/media/branded-product-notebooks-960.2e59f3d96e97.webp",
+    "srcset": "/media/branded-product-notebooks-320.3de2420c43c4.webp 320w, /media/branded-product-notebooks-640.7cc47e7f9530.webp 640w, /media/branded-product-notebooks-960.2e59f3d96e97.webp 960w",
+    "avifSrcset": "/media/branded-product-notebooks-320.d1d181171238.avif 320w, /media/branded-product-notebooks-640.2d35e7b03906.avif 640w, /media/branded-product-notebooks-960.878367499a7b.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: black clasp notebook with a branded front cover",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "caps": {
+    "src": "/media/branded-product-caps-960.8b532367914c.webp",
+    "srcset": "/media/branded-product-caps-320.53c286da449c.webp 320w, /media/branded-product-caps-640.2225de66c3d7.webp 640w, /media/branded-product-caps-960.8b532367914c.webp 960w",
+    "avifSrcset": "/media/branded-product-caps-320.c68fad4114c4.avif 320w, /media/branded-product-caps-640.b2d96e13483c.avif 640w, /media/branded-product-caps-960.3a1a389d0ea6.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: black cap with a front-crown embroidered badge",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "trophies": {
+    "src": "/media/branded-product-trophies-960.90cab13c49f1.webp",
+    "srcset": "/media/branded-product-trophies-320.853acdc2206f.webp 320w, /media/branded-product-trophies-640.e449a14a57c7.webp 640w, /media/branded-product-trophies-960.90cab13c49f1.webp 960w",
+    "avifSrcset": "/media/branded-product-trophies-320.95cb49ecaeed.avif 320w, /media/branded-product-trophies-640.177aee47e599.avif 640w, /media/branded-product-trophies-960.5fd003d849cb.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: three glass star awards with branded imprints",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "steel-sipper-bottle": {
+    "src": "/media/branded-product-steel-sipper-bottle-960.c99fae8831d1.webp",
+    "srcset": "/media/branded-product-steel-sipper-bottle-320.40dacb703dd2.webp 320w, /media/branded-product-steel-sipper-bottle-640.d4e999f44b8b.webp 640w, /media/branded-product-steel-sipper-bottle-960.c99fae8831d1.webp 960w",
+    "avifSrcset": "/media/branded-product-steel-sipper-bottle-320.43f86ad485b6.avif 320w, /media/branded-product-steel-sipper-bottle-640.6df974312c5e.avif 640w, /media/branded-product-steel-sipper-bottle-960.4bea90d52ab9.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: paired black and white sipper bottles with OfNeeds branding",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "jackets": {
+    "src": "/media/branded-product-jackets-960.cc9bd42c8fd4.webp",
+    "srcset": "/media/branded-product-jackets-320.7efd3fde2b0b.webp 320w, /media/branded-product-jackets-640.3d40d029e1d3.webp 640w, /media/branded-product-jackets-960.cc9bd42c8fd4.webp 960w",
+    "avifSrcset": "/media/branded-product-jackets-320.563ed42486e5.avif 320w, /media/branded-product-jackets-640.265e9c73510b.avif 640w, /media/branded-product-jackets-960.23d3baa8c2a4.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: black jacket with left-chest embroidery",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "reusable-tote-bag": {
+    "src": "/media/branded-product-reusable-tote-bag-960.06c0e07a8738.webp",
+    "srcset": "/media/branded-product-reusable-tote-bag-320.10b73888d20d.webp 320w, /media/branded-product-reusable-tote-bag-640.f4d9c25d4ce8.webp 640w, /media/branded-product-reusable-tote-bag-960.06c0e07a8738.webp 960w",
+    "avifSrcset": "/media/branded-product-reusable-tote-bag-320.72ff427446ea.avif 320w, /media/branded-product-reusable-tote-bag-640.7c8b33b61e63.avif 640w, /media/branded-product-reusable-tote-bag-960.5b5755150722.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: natural canvas tote with a centered OfNeeds print",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "backpacks": {
+    "src": "/media/branded-product-backpacks-960.2ff16b1a5ba3.webp",
+    "srcset": "/media/branded-product-backpacks-320.912fd6313892.webp 320w, /media/branded-product-backpacks-640.e238738d297d.webp 640w, /media/branded-product-backpacks-960.2ff16b1a5ba3.webp 960w",
+    "avifSrcset": "/media/branded-product-backpacks-320.f854bf9bd27f.avif 320w, /media/branded-product-backpacks-640.e17e8818d4ae.avif 640w, /media/branded-product-backpacks-960.098ef6089b17.avif 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Illustrative OfNeeds branding mockup: black backpack with a branded front pocket",
+    "fit": "contain",
+    "position": "50% 50%"
+  }
+}

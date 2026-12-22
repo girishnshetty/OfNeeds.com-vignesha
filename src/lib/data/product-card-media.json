@@ -1,0 +1,82 @@
+{
+  "t-shirts": {
+    "src": "/media/card-t-shirts-800.dad17003994b.webp",
+    "srcset": "/media/card-t-shirts-320.be760ffe0dbf.webp 320w, /media/card-t-shirts-640.37183efc2205.webp 640w, /media/card-t-shirts-800.dad17003994b.webp 800w",
+    "avifSrcset": "/media/card-t-shirts-320.91f7c33e2217.avif 320w, /media/card-t-shirts-640.c6cd01cf3ca5.avif 640w, /media/card-t-shirts-800.42a22488c560.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds t shirts product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "notebooks": {
+    "src": "/media/card-notebooks-800.3de6b8270a5c.webp",
+    "srcset": "/media/card-notebooks-320.92d4525d98a7.webp 320w, /media/card-notebooks-640.c8d156974be3.webp 640w, /media/card-notebooks-800.3de6b8270a5c.webp 800w",
+    "avifSrcset": "/media/card-notebooks-320.da99e0cb043f.avif 320w, /media/card-notebooks-640.312802f4eb50.avif 640w, /media/card-notebooks-800.d17197aec399.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds notebooks product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "caps": {
+    "src": "/media/card-caps-800.611d7920096a.webp",
+    "srcset": "/media/card-caps-320.a5e9187aa79e.webp 320w, /media/card-caps-640.eeb4c1151891.webp 640w, /media/card-caps-800.611d7920096a.webp 800w",
+    "avifSrcset": "/media/card-caps-320.058b02bc9a8c.avif 320w, /media/card-caps-640.0bf335b1db14.avif 640w, /media/card-caps-800.f28e55d12ea1.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds caps product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "trophies": {
+    "src": "/media/card-trophies-800.171e0bba1f30.webp",
+    "srcset": "/media/card-trophies-320.55ec64b6f420.webp 320w, /media/card-trophies-640.c67961225956.webp 640w, /media/card-trophies-800.171e0bba1f30.webp 800w",
+    "avifSrcset": "/media/card-trophies-320.c49353728fe4.avif 320w, /media/card-trophies-640.63e4c5f291e3.avif 640w, /media/card-trophies-800.c07f24562b10.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds trophies product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "steel-sipper-bottle": {
+    "src": "/media/card-steel-sipper-bottle-800.7be63d399eb5.webp",
+    "srcset": "/media/card-steel-sipper-bottle-320.ff63dc35f28b.webp 320w, /media/card-steel-sipper-bottle-640.365aa5abbbd2.webp 640w, /media/card-steel-sipper-bottle-800.7be63d399eb5.webp 800w",
+    "avifSrcset": "/media/card-steel-sipper-bottle-320.4a7aa1eb226c.avif 320w, /media/card-steel-sipper-bottle-640.01071d2eb588.avif 640w, /media/card-steel-sipper-bottle-800.95893eb4b9ad.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds steel sipper bottle product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "jackets": {
+    "src": "/media/card-jackets-800.888762d6b7a5.webp",
+    "srcset": "/media/card-jackets-320.eb6da417160c.webp 320w, /media/card-jackets-640.a9fb5f50495f.webp 640w, /media/card-jackets-800.888762d6b7a5.webp 800w",
+    "avifSrcset": "/media/card-jackets-320.66550445cbd2.avif 320w, /media/card-jackets-640.96a612e523ae.avif 640w, /media/card-jackets-800.baf84284d86e.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds jackets product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "reusable-tote-bag": {
+    "src": "/media/card-reusable-tote-bag-800.d99d0ae6cfbe.webp",
+    "srcset": "/media/card-reusable-tote-bag-320.d9faba45fee9.webp 320w, /media/card-reusable-tote-bag-640.9befe5c216eb.webp 640w, /media/card-reusable-tote-bag-800.d99d0ae6cfbe.webp 800w",
+    "avifSrcset": "/media/card-reusable-tote-bag-320.c3eb74180c01.avif 320w, /media/card-reusable-tote-bag-640.443d33260285.avif 640w, /media/card-reusable-tote-bag-800.bb29c26dc6c4.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds reusable tote bag product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "backpacks": {
+    "src": "/media/card-backpacks-800.e95d24ae0562.webp",
+    "srcset": "/media/card-backpacks-320.994ecc921459.webp 320w, /media/card-backpacks-640.e650ed2ad4bf.webp 640w, /media/card-backpacks-800.e95d24ae0562.webp 800w",
+    "avifSrcset": "/media/card-backpacks-320.2adf5475cf2d.avif 320w, /media/card-backpacks-640.b7692eca7f47.avif 640w, /media/card-backpacks-800.9d12d6eb04f7.avif 800w",
+    "width": 800,
+    "height": 600,
+    "alt": "Original OfNeeds backpacks product reference; exact model confirmed in quote",
+    "fit": "cover",
+    "position": "50% 50%"
+  }
+}

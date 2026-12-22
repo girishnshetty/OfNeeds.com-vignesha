@@ -1,0 +1,92 @@
+{
+  "t-shirts": {
+    "src": "/media/product-t-shirts-500.5d73b6c31f05.webp",
+    "srcset": "/media/product-t-shirts-240.feb14448ccce.webp 240w, /media/product-t-shirts-480.65bf8e0e32f4.webp 480w, /media/product-t-shirts-500.5d73b6c31f05.webp 500w",
+    "avifSrcset": "/media/product-t-shirts-240.ffe51df3b14b.avif 240w, /media/product-t-shirts-480.c94a4e722cdb.avif 480w, /media/product-t-shirts-500.d224e98c5247.avif 500w",
+    "width": 500,
+    "height": 500,
+    "alt": "Original OfNeeds t shirts product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "notebooks": {
+    "src": "/media/product-notebooks-320.1531d511c178.webp",
+    "srcset": "/media/product-notebooks-240.27cfeb32f7ee.webp 240w, /media/product-notebooks-320.1531d511c178.webp 320w",
+    "avifSrcset": "/media/product-notebooks-240.eef1781eb7a6.avif 240w, /media/product-notebooks-320.7bc51f820653.avif 320w",
+    "width": 320,
+    "height": 382,
+    "alt": "Original OfNeeds notebooks product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "caps": {
+    "src": "/media/product-caps-454.7c92f7b38563.webp",
+    "srcset": "/media/product-caps-240.ea1d1d56ff26.webp 240w, /media/product-caps-454.7c92f7b38563.webp 454w",
+    "avifSrcset": "/media/product-caps-240.91df30597fdc.avif 240w, /media/product-caps-454.8941bbe1fedf.avif 454w",
+    "width": 454,
+    "height": 549,
+    "alt": "Original OfNeeds caps product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "trophies": {
+    "src": "/media/product-trophies-493.0fa7a61eb732.webp",
+    "srcset": "/media/product-trophies-240.1fbfff790021.webp 240w, /media/product-trophies-480.1c23b4aee5f3.webp 480w, /media/product-trophies-493.0fa7a61eb732.webp 493w",
+    "avifSrcset": "/media/product-trophies-240.2be5a9644070.avif 240w, /media/product-trophies-480.16a8b077fee3.avif 480w, /media/product-trophies-493.3afd0cefa999.avif 493w",
+    "width": 493,
+    "height": 506,
+    "alt": "Original OfNeeds trophies product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "steel-sipper-bottle": {
+    "src": "/media/product-steel-sipper-bottle-500.f0ea1b5ee27b.webp",
+    "srcset": "/media/product-steel-sipper-bottle-240.47108a78fc72.webp 240w, /media/product-steel-sipper-bottle-480.add31dd8fc5a.webp 480w, /media/product-steel-sipper-bottle-500.f0ea1b5ee27b.webp 500w",
+    "avifSrcset": "/media/product-steel-sipper-bottle-240.a8577b322c69.avif 240w, /media/product-steel-sipper-bottle-480.0bd6e13d1370.avif 480w, /media/product-steel-sipper-bottle-500.0e76e1750d8a.avif 500w",
+    "width": 500,
+    "height": 500,
+    "alt": "Original OfNeeds steel sipper bottle product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "jackets": {
+    "src": "/media/product-jackets-472.43c70df44bee.webp",
+    "srcset": "/media/product-jackets-240.91911f687e41.webp 240w, /media/product-jackets-472.43c70df44bee.webp 472w",
+    "avifSrcset": "/media/product-jackets-240.1552568b5fec.avif 240w, /media/product-jackets-472.dd7161c36239.avif 472w",
+    "width": 472,
+    "height": 528,
+    "alt": "Original OfNeeds jackets product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "reusable-tote-bag": {
+    "src": "/media/product-reusable-tote-bag-475.82dc6e7483a7.webp",
+    "srcset": "/media/product-reusable-tote-bag-240.99aaa492793a.webp 240w, /media/product-reusable-tote-bag-475.82dc6e7483a7.webp 475w",
+    "avifSrcset": "/media/product-reusable-tote-bag-240.f6ece271ab75.avif 240w, /media/product-reusable-tote-bag-475.9fb1a4240040.avif 475w",
+    "width": 475,
+    "height": 525,
+    "alt": "Original OfNeeds reusable tote bag product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "backpacks": {
+    "src": "/media/product-backpacks-518.ee6cc0868787.webp",
+    "srcset": "/media/product-backpacks-240.eafad2bf1dc8.webp 240w, /media/product-backpacks-480.9ff8a954e472.webp 480w, /media/product-backpacks-518.ee6cc0868787.webp 518w",
+    "avifSrcset": "/media/product-backpacks-240.44738310c214.avif 240w, /media/product-backpacks-480.9cba22889dca.avif 480w, /media/product-backpacks-518.ecebf59967a6.avif 518w",
+    "width": 518,
+    "height": 481,
+    "alt": "Original OfNeeds backpacks product reference; exact model confirmed in quote",
+    "fit": "contain",
+    "position": "50% 50%"
+  },
+  "polo-hero": {
+    "src": "/media/polo-hero-720.2415f2b6b0bf.webp",
+    "srcset": "/media/polo-hero-240.25e85a24c410.webp 240w, /media/polo-hero-480.5600169f7211.webp 480w, /media/polo-hero-720.2415f2b6b0bf.webp 720w",
+    "avifSrcset": "/media/polo-hero-240.fc34f227bab7.avif 240w, /media/polo-hero-480.3daecf077dde.avif 480w, /media/polo-hero-720.617ea80b10da.avif 720w",
+    "width": 720,
+    "height": 480,
+    "alt": "Illustrative navy collared polo isolated from the existing apparel reference",
+    "position": "50% 50%",
+    "fit": "contain"
+  }
+}

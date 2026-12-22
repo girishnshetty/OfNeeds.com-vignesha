@@ -1,0 +1,18 @@
+{
+  "welcome-kit-1": {
+    "src": "/media/kit-carousel-welcome-kit-1-1200.142bf2ce1f83.webp",
+    "srcset": "/media/kit-carousel-welcome-kit-1-400.3e18348e031a.webp 400w, /media/kit-carousel-welcome-kit-1-800.e2c10effcffc.webp 800w, /media/kit-carousel-welcome-kit-1-1200.142bf2ce1f83.webp 1200w",
+    "avifSrcset": "/media/kit-carousel-welcome-kit-1-400.aec81c34c3fd.avif 400w, /media/kit-carousel-welcome-kit-1-800.ea64793998ff.avif 800w, /media/kit-carousel-welcome-kit-1-1200.f2f513c1db44.avif 1200w",
+    "width": 1200,
+    "height": 800,
+    "alt": "Illustrative OfNeeds ₹599 starter kit: black T-shirt, navy notebook, pen and welcome card"
+  },
+  "welcome-kit-2": {
+    "src": "/media/kit-carousel-welcome-kit-2-1200.d79b8a4a7eb5.webp",
+    "srcset": "/media/kit-carousel-welcome-kit-2-400.a79a4022d4b0.webp 400w, /media/kit-carousel-welcome-kit-2-800.b69e21c208be.webp 800w, /media/kit-carousel-welcome-kit-2-1200.d79b8a4a7eb5.webp 1200w",
+    "avifSrcset": "/media/kit-carousel-welcome-kit-2-400.292302e14f9b.avif 400w, /media/kit-carousel-welcome-kit-2-800.7c8543753007.avif 800w, /media/kit-carousel-welcome-kit-2-1200.af107812a5cf.avif 1200w",
+    "width": 1200,
+    "height": 800,
+    "alt": "Illustrative OfNeeds ₹1,099 essential kit: navy polo, tan executive notebook, pen and black sipper bottle"
+  }
+}

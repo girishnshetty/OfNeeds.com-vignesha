@@ -1,0 +1,61 @@
+[
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "source": "assets/client-logo-originals/amazon.png",
+    "sourcePage": "https://press.aboutamazon.com/logos",
+    "assetUrl": "https://assets.aboutamazon.com/2e/d7/ac71f1f344c39f8949f48fc89e71/amazon-logo-squid-ink-smile-orange.png"
+  },
+  {
+    "id": "antstack",
+    "name": "AntStack",
+    "source": "assets/client-logo-originals/antstack.png",
+    "sourcePage": "https://github.com/antstackio",
+    "assetUrl": "https://avatars.githubusercontent.com/u/54535378?v=4&s=1024",
+    "caption": "AntStack"
+  },
+  {
+    "id": "infor",
+    "name": "Infor",
+    "source": "assets/client-logo-originals/infor.svg",
+    "sourcePage": "https://www.infor.com/",
+    "assetUrl": "Original header SVG, viewBox 0 0 83 32",
+    "note": "Original vector outlines, using red from the supplied Infor brand reference."
+  },
+  {
+    "id": "sri-value-tech",
+    "name": "Sri Value Tech",
+    "source": "static/company-logos/sri-value-tech.png",
+    "sourcePage": null,
+    "note": "Retained supplied original; sufficient native pixels for the display size."
+  },
+  {
+    "id": "valzy",
+    "name": "Valzy",
+    "source": "static/company-logos/valzy.png",
+    "sourcePage": "https://www.valzy.in/",
+    "note": "Retained supplied original full wordmark; sufficient native pixels for the display size."
+  },
+  {
+    "id": "avo",
+    "name": "AVO Automation",
+    "source": "assets/client-logo-originals/avo.png",
+    "sourcePage": "https://avoautomation.com/",
+    "assetUrl": "https://avoautomation.com/hubfs/Website%20images/avo-automation-logo.png"
+  },
+  {
+    "id": "socure",
+    "name": "Socure",
+    "source": "assets/client-logo-originals/socure.svg",
+    "sourcePage": "https://www.socure.com/",
+    "assetUrl": "Original header SVG, viewBox 0 0 109 28",
+    "note": "Original vector outlines and orange mark; reversed white wordmark uses navy sampled from the supplied brand reference for the light background."
+  },
+  {
+    "id": "wheels-box",
+    "name": "Wheels Box",
+    "source": "static/company-logos/icon-192.png",
+    "sourcePage": null,
+    "note": "Retained supplied high-resolution brand mark; no replacement with an unverified similarly named company."
+  }
+]

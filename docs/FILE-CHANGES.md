@@ -1,0 +1,94 @@
+# Files changed
+
+Scope: ofneeds-source-preview only. Source-data manifests are now explicitly tracked despite the parent workspace data-directory ignore rule. Generated build/cache folders and local validation outputs are excluded.
+
+- docs/CATALOGUE-REVIEW.md
+- docs/IMPLEMENTATION-REPORT.md
+- docs/insights-drafts.json
+- .gitignore
+- package-lock.json
+- package.json
+- README.md
+- src/lib/components/Brands.svelte
+- src/lib/components/CaseStudies.svelte
+- src/lib/components/CatalogueSection.svelte
+- src/lib/components/CategoryGrid.svelte
+- src/lib/components/Clients.svelte
+- src/lib/components/Faq.svelte
+- src/lib/components/Footer.svelte
+- src/lib/components/GiftingSolutions.svelte
+- src/lib/components/Header.svelte
+- src/lib/components/HeroCarousel.svelte
+- src/lib/components/PageIntro.svelte
+- src/lib/components/ProductGrid.svelte
+- src/lib/components/QuoteForm.svelte
+- src/lib/components/Seo.svelte
+- src/lib/components/SeoCollections.svelte
+- src/lib/components/Testimonials.svelte
+- src/lib/components/WelcomeKits.svelte
+- src/lib/components/WhatsApp.svelte
+- src/lib/seo.ts
+- src/lib/server/leads.ts
+- src/routes/[slug]/+page.svelte
+- src/routes/+error.svelte
+- src/routes/+layout.svelte
+- src/routes/+page.svelte
+- src/routes/brands/[slug]/+page.svelte
+- src/routes/catalogues/+page.svelte
+- src/routes/contact/+page.server.ts
+- src/routes/insights/[slug]/+page.svelte
+- src/routes/sitemap.xml/+server.ts
+- tests/lead-integration.mjs
+- tests/lead-validation.test.mjs
+- tests/seo-audit.mjs
+- tests/site-smoke.mjs
+- vite.config.ts
+- scripts/audit-catalogues.mjs
+- scripts/measure-local.mjs
+- src/hooks.server.ts
+- src/lib/analytics.ts
+- src/lib/components/InsightsList.svelte
+- src/lib/components/ProductCard.svelte
+- src/lib/components/QuoteShortlist.svelte
+- src/lib/data/brand-references.json
+- src/lib/data/brand-references.ts
+- src/lib/data/catalog.ts
+- src/lib/data/catalogue-review.json
+- src/lib/data/catalogues.json
+- src/lib/data/catalogues.ts
+- src/lib/data/categories.ts
+- src/lib/data/editorial.ts
+- src/lib/data/hero-slides.ts
+- src/lib/data/image-sizes.json
+- src/lib/data/legacy.ts
+- src/lib/data/pages.ts
+- src/lib/data/photography.ts
+- src/lib/data/product-types.ts
+- src/lib/data/products.ts
+- src/lib/data/seo-landings.json
+- src/lib/data/seo-landings.ts
+- src/lib/data/seo-pages.json
+- src/lib/data/seo-pages.ts
+- src/lib/data/seo-redirects.ts
+- src/lib/data/site.ts
+- src/lib/lead-validation.ts
+- src/lib/quote-items.ts
+- src/lib/quote.ts
+- src/lib/server/submissions.ts
+- src/routes/improvements.css
+- src/routes/products/[slug]/+page.svelte
+- src/routes/products/[slug]/+page.ts
+- src/routes/products/+page.svelte
+- static/optimized/ofneeds-logo.webp
+- tests/helpers/load-typescript.mjs
+- tests/quote-workflow.test.mjs
+- bun.lock
+- docs/FILE-CHANGES.md
+
+## 20 October quality follow-up
+
+- Customer stories: `src/lib/data/customer-stories.ts`, `CaseStudies.svelte`, `Testimonials.svelte`, homepage and shared styling. Original quote data is unchanged.
+- Enquiries: `QuoteForm.svelte` adds on-demand Tally loading, frame focus and linked error feedback. `docs/enquiry-verification.json` records the single approved test and owner-confirmed inbox receipt.
+- Images: `photography.ts`, `optimized-media.json`, 91 generated files in `static/media/`, original references in `docs/photography-sources.json`, optional `scripts/optimize-media.mjs` and Amplify `customHttp.yml`.
+- Validation: product-card accessible names, `tests/media-manifest.test.mjs`, customer-story source check in `tests/quote-workflow.test.mjs` and the test command in `package.json`.
+- Reports and handoff: `README.md`, `docs/QUALITY-REPORT.md`, `docs/quality-results.json`, `docs/CONTENT-INTAKE.md` and `docs/IMPLEMENTATION-REPORT.md`.

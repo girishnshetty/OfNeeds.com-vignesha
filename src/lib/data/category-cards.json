@@ -1,0 +1,122 @@
+[
+  {
+    "id": "apparel",
+    "title": "Corporate Apparel",
+    "href": "/corporate-apparel",
+    "source": "assets/category-originals/apparel-v2.png",
+    "alt": "Illustrative OfNeeds apparel collection with folded navy polo, sage T-shirt, jacket and cap",
+    "photo": {
+      "src": "/media/category-apparel-960.84f494cd5fc4.webp",
+      "srcset": "/media/category-apparel-360.7b9c4be644f1.webp 360w, /media/category-apparel-640.29ad559f5c74.webp 640w, /media/category-apparel-960.84f494cd5fc4.webp 960w",
+      "avifSrcset": "/media/category-apparel-360.904f84059638.avif 360w, /media/category-apparel-640.5f168a301ea8.avif 640w, /media/category-apparel-960.f0c49137b4b8.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds apparel collection with folded navy polo, sage T-shirt, jacket and cap"
+    }
+  },
+  {
+    "id": "gift-sets",
+    "title": "Corporate Gift Sets",
+    "href": "/custom-gift-sets",
+    "source": "static/branding-mockups/box-ofneeds-v1.png",
+    "alt": "OfNeeds gift-set mockup with diary, wallet, keyring, pen, mug and bottle",
+    "photo": {
+      "src": "/media/category-gift-sets-960.c80eac764093.webp",
+      "srcset": "/media/category-gift-sets-360.6a3fab43ee1c.webp 360w, /media/category-gift-sets-640.d54d6fc5f91c.webp 640w, /media/category-gift-sets-960.c80eac764093.webp 960w",
+      "avifSrcset": "/media/category-gift-sets-360.13cd4da75020.avif 360w, /media/category-gift-sets-640.533726205186.avif 640w, /media/category-gift-sets-960.712e217db8d3.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "OfNeeds gift-set mockup with diary, wallet, keyring, pen, mug and bottle"
+    }
+  },
+  {
+    "id": "welcome",
+    "title": "Employee Welcome Kits",
+    "href": "/employee-welcome-kits-bangalore",
+    "source": "assets/category-originals/welcome-v2.png",
+    "alt": "Illustrative OfNeeds employee welcome assortment with apparel, backpack, bottle and work essentials",
+    "photo": {
+      "src": "/media/category-welcome-960.88d1a84f7747.webp",
+      "srcset": "/media/category-welcome-360.e8e2460a3d5e.webp 360w, /media/category-welcome-640.fda274539565.webp 640w, /media/category-welcome-960.88d1a84f7747.webp 960w",
+      "avifSrcset": "/media/category-welcome-360.3e0e32b310b9.avif 360w, /media/category-welcome-640.bad3872912dd.avif 640w, /media/category-welcome-960.d7deb9bf35f8.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative OfNeeds employee welcome assortment with apparel, backpack, bottle and work essentials"
+    }
+  },
+  {
+    "id": "bags",
+    "title": "Bags & Backpacks",
+    "href": "/corporate-backpacks",
+    "source": "assets/category-originals/bags-v2.png",
+    "alt": "Studio mockup of a black Wesley backpack beside an off-white OfNeeds canvas tote",
+    "photo": {
+      "src": "/media/category-bags-960.bbd0e50b9f08.webp",
+      "srcset": "/media/category-bags-360.274c39c7af93.webp 360w, /media/category-bags-640.e66004fc0ca4.webp 640w, /media/category-bags-960.bbd0e50b9f08.webp 960w",
+      "avifSrcset": "/media/category-bags-360.43472f349b8c.avif 360w, /media/category-bags-640.fd5a01e86a7f.avif 640w, /media/category-bags-960.76e045a75e9c.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Studio mockup of a black Wesley backpack beside an off-white OfNeeds canvas tote"
+    }
+  },
+  {
+    "id": "drinkware",
+    "title": "Bottles & Mugs",
+    "href": "/corporate-drinkware",
+    "source": "assets/category-originals/drinkware-v2.png",
+    "alt": "OfNeeds bottle-and-mug mockup with paired dark and white bottles and a black handled mug",
+    "photo": {
+      "src": "/media/category-drinkware-960.2adc78c68998.webp",
+      "srcset": "/media/category-drinkware-360.d6039f90825d.webp 360w, /media/category-drinkware-640.53dfbb5e07b1.webp 640w, /media/category-drinkware-960.2adc78c68998.webp 960w",
+      "avifSrcset": "/media/category-drinkware-360.6928b7e3fef5.avif 360w, /media/category-drinkware-640.1664dfd190ae.avif 640w, /media/category-drinkware-960.44ea5a8b0cfa.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "OfNeeds bottle-and-mug mockup with paired dark and white bottles and a black handled mug"
+    }
+  },
+  {
+    "id": "diaries",
+    "title": "Diaries & Pens",
+    "href": "/corporate-diaries",
+    "source": "assets/category-originals/diaries-v2.png",
+    "alt": "Studio mockup of an OfNeeds black diary and matching pen",
+    "photo": {
+      "src": "/media/category-diaries-960.54290a0f785f.webp",
+      "srcset": "/media/category-diaries-360.0673844e03d0.webp 360w, /media/category-diaries-640.5a011f956798.webp 640w, /media/category-diaries-960.54290a0f785f.webp 960w",
+      "avifSrcset": "/media/category-diaries-360.f3b4ce4eb1c6.avif 360w, /media/category-diaries-640.a4179e9ecd3a.avif 640w, /media/category-diaries-960.1c923b1f9f14.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Studio mockup of an OfNeeds black diary and matching pen"
+    }
+  },
+  {
+    "id": "tech",
+    "title": "Electronics & Tech",
+    "href": "/tech-corporate-gifts",
+    "source": "assets/category-originals/tech-v2.png",
+    "alt": "Illustrative technology gift category with teal headphones and a compact white keyboard",
+    "photo": {
+      "src": "/media/category-tech-960.d15dd47d5031.webp",
+      "srcset": "/media/category-tech-360.12939fc96dcf.webp 360w, /media/category-tech-640.a1b898bd339e.webp 640w, /media/category-tech-960.d15dd47d5031.webp 960w",
+      "avifSrcset": "/media/category-tech-360.1c4fdc095e72.avif 360w, /media/category-tech-640.67d52015d17e.avif 640w, /media/category-tech-960.6cc571e1aca1.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Illustrative technology gift category with teal headphones and a compact white keyboard"
+    }
+  },
+  {
+    "id": "awards",
+    "title": "Trophies & Awards",
+    "href": "/corporate-trophies",
+    "source": "assets/category-originals/awards-v2.png",
+    "alt": "Studio presentation mockup of three glass star awards on black bases",
+    "photo": {
+      "src": "/media/category-awards-960.a1872548fc9e.webp",
+      "srcset": "/media/category-awards-360.bfc9c092add2.webp 360w, /media/category-awards-640.1d7824689d04.webp 640w, /media/category-awards-960.a1872548fc9e.webp 960w",
+      "avifSrcset": "/media/category-awards-360.72c063a0bf62.avif 360w, /media/category-awards-640.1bc12b570063.avif 640w, /media/category-awards-960.b12b336e27e1.avif 960w",
+      "width": 1200,
+      "height": 900,
+      "alt": "Studio presentation mockup of three glass star awards on black bases"
+    }
+  }
+]

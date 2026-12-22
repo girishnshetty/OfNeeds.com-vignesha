@@ -1,0 +1,114 @@
+[
+  {
+    "id": "shirt",
+    "label": "Polo T-shirt",
+    "source": "static/branding-mockups/polo-model-white-jeans-plain-v2.png",
+    "brandedSource": "static/branding-mockups/polo-model-white-jeans-ofneeds-v2.png",
+    "description": "Model wearing a white polo T-shirt and blue jeans",
+    "isModel": true,
+    "original": {
+      "src": "/media/branding-shirt-original-960.791d72e99dc9.webp",
+      "srcset": "/media/branding-shirt-original-360.972287056140.webp 360w, /media/branding-shirt-original-640.ddcb60804d12.webp 640w, /media/branding-shirt-original-960.791d72e99dc9.webp 960w",
+      "avifSrcset": "/media/branding-shirt-original-360.129345a81454.avif 360w, /media/branding-shirt-original-640.781f441d82ce.avif 640w, /media/branding-shirt-original-960.2a374adf0688.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Model wearing a white polo T-shirt and blue jeans — plain polo styling mockup"
+    },
+    "branded": {
+      "src": "/media/branding-shirt-branded-960.4ff6b54e7fde.webp",
+      "srcset": "/media/branding-shirt-branded-360.f3e629c9844d.webp 360w, /media/branding-shirt-branded-640.08c58482c617.webp 640w, /media/branding-shirt-branded-960.4ff6b54e7fde.webp 960w",
+      "avifSrcset": "/media/branding-shirt-branded-360.bb373ab33e31.avif 360w, /media/branding-shirt-branded-640.909b15777f3a.avif 640w, /media/branding-shirt-branded-960.d83c97a030ee.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Model wearing a white polo T-shirt and blue jeans — digital OfNeeds branding mockup with logo on the wearer’s left chest"
+    }
+  },
+  {
+    "id": "diary",
+    "label": "Diary",
+    "source": "static/product-images/notebook.png",
+    "description": "Black diary with a clasp closure",
+    "original": {
+      "src": "/media/branding-diary-original-960.566b6ce7633e.webp",
+      "srcset": "/media/branding-diary-original-360.6c06b786216c.webp 360w, /media/branding-diary-original-640.cc7a0b08299d.webp 640w, /media/branding-diary-original-960.566b6ce7633e.webp 960w",
+      "avifSrcset": "/media/branding-diary-original-360.b012e87aeffc.avif 360w, /media/branding-diary-original-640.9968972f4e23.avif 640w, /media/branding-diary-original-960.002d47b6d459.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Black diary with a clasp closure — original catalogue product photo"
+    },
+    "branded": {
+      "src": "/media/branding-diary-branded-960.ba9ccdcbe571.webp",
+      "srcset": "/media/branding-diary-branded-360.b6c03cd223e7.webp 360w, /media/branding-diary-branded-640.ae9d79515215.webp 640w, /media/branding-diary-branded-960.ba9ccdcbe571.webp 960w",
+      "avifSrcset": "/media/branding-diary-branded-360.98b0088b5e4f.avif 360w, /media/branding-diary-branded-640.9b7945dc50dc.avif 640w, /media/branding-diary-branded-960.f6e464b515b4.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Black diary with a clasp closure — digital OfNeeds branding mockup with logo on the product"
+    }
+  },
+  {
+    "id": "bottle",
+    "label": "Bottles",
+    "source": "static/product-images/steel-sipper-bottle.png",
+    "description": "Dark and white bottles with a gold gift ribbon",
+    "original": {
+      "src": "/media/branding-bottle-original-960.0837ce9461aa.webp",
+      "srcset": "/media/branding-bottle-original-360.8056bbd947aa.webp 360w, /media/branding-bottle-original-640.cffe9d23154b.webp 640w, /media/branding-bottle-original-960.0837ce9461aa.webp 960w",
+      "avifSrcset": "/media/branding-bottle-original-360.d580e565c617.avif 360w, /media/branding-bottle-original-640.ef3ebfbc8cd9.avif 640w, /media/branding-bottle-original-960.f9dd52bec01f.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Dark and white bottles with a gold gift ribbon — original catalogue product photo"
+    },
+    "branded": {
+      "src": "/media/branding-bottle-branded-960.cef235a03567.webp",
+      "srcset": "/media/branding-bottle-branded-360.b3c5ab11f039.webp 360w, /media/branding-bottle-branded-640.381a0d8be472.webp 640w, /media/branding-bottle-branded-960.cef235a03567.webp 960w",
+      "avifSrcset": "/media/branding-bottle-branded-360.acdc07104b01.avif 360w, /media/branding-bottle-branded-640.4e2e847acdc4.avif 640w, /media/branding-bottle-branded-960.71d66014bd90.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Dark and white bottles with a gold gift ribbon — digital OfNeeds branding mockup with logo on the product"
+    }
+  },
+  {
+    "id": "bag",
+    "label": "Backpack",
+    "source": "static/product-images/back-bags.png",
+    "description": "Black Wesley backpack with red zipper details",
+    "original": {
+      "src": "/media/branding-bag-original-960.24025304faaa.webp",
+      "srcset": "/media/branding-bag-original-360.088190823e0b.webp 360w, /media/branding-bag-original-640.c36399d27d1f.webp 640w, /media/branding-bag-original-960.24025304faaa.webp 960w",
+      "avifSrcset": "/media/branding-bag-original-360.3708a978b0cc.avif 360w, /media/branding-bag-original-640.c217bb8406ee.avif 640w, /media/branding-bag-original-960.b1e764d2ad29.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Black Wesley backpack with red zipper details — original catalogue product photo"
+    },
+    "branded": {
+      "src": "/media/branding-bag-branded-960.82ddfc5537ba.webp",
+      "srcset": "/media/branding-bag-branded-360.2bd4bc8459d7.webp 360w, /media/branding-bag-branded-640.4ef19e59bafd.webp 640w, /media/branding-bag-branded-960.82ddfc5537ba.webp 960w",
+      "avifSrcset": "/media/branding-bag-branded-360.80d75d3db98a.avif 360w, /media/branding-bag-branded-640.fed6a704dca7.avif 640w, /media/branding-bag-branded-960.11022fba1539.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Black Wesley backpack with red zipper details — digital OfNeeds branding mockup with logo on the product"
+    }
+  },
+  {
+    "id": "box",
+    "label": "Gift set",
+    "source": "static/photography/custom-provided-684.webp",
+    "description": "Open black gift box with diary, wallet, keychain, mug, pen and bottle",
+    "original": {
+      "src": "/media/branding-box-original-960.3bc53efec379.webp",
+      "srcset": "/media/branding-box-original-360.20bd167e5f89.webp 360w, /media/branding-box-original-640.286f112a711b.webp 640w, /media/branding-box-original-960.3bc53efec379.webp 960w",
+      "avifSrcset": "/media/branding-box-original-360.54a804cccad6.avif 360w, /media/branding-box-original-640.1b01f34efca3.avif 640w, /media/branding-box-original-960.de707a852ed0.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Open black gift box with diary, wallet, keychain, mug, pen and bottle — original catalogue product photo"
+    },
+    "branded": {
+      "src": "/media/branding-box-branded-960.3529097034f4.webp",
+      "srcset": "/media/branding-box-branded-360.22a006a46322.webp 360w, /media/branding-box-branded-640.11144b3c2d95.webp 640w, /media/branding-box-branded-960.3529097034f4.webp 960w",
+      "avifSrcset": "/media/branding-box-branded-360.7d1bc684ca9c.avif 360w, /media/branding-box-branded-640.08b655b69bab.avif 640w, /media/branding-box-branded-960.6226d41b7820.avif 960w",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Open black gift box with diary, wallet, keychain, mug, pen and bottle — digital OfNeeds branding mockup with logo on the product"
+    }
+  }
+]
